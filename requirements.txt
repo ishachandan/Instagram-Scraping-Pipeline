@@ -1,0 +1,6 @@
+pandas
+yt-dlp
+instaloader
+openai-whisper
+ffmpeg-python
+tqdm
